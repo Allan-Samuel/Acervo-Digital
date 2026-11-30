@@ -196,15 +196,15 @@ const PROCESSOS = {
         }
     },
     'indio-galdino': {
-        titulo: 'Caso Índio Galdino',
+        titulo: 'Caso Galdino',
         pdf: 'processos/Processo_Índio_Galdino.pdf',
         previa: 'previa_processos/PROCESSOS_HISTORICOS_caso_indio_galdino.pdf',
         cartao: {
-            nome: "Caso Índio Galdino",
+            nome: "Caso Galdino",
             miniatura: "img/logo_indio_galdino.jpg",
-            alt: "Caso Índio Galdino",
+            alt: "Caso Galdino",
             tipo: "AÇÃO PENAL",
-            cabecalho: "Caso Índio Galdino",
+            cabecalho: "Caso Galdino",
             numero: "Processo nº 17901/1997"
         }
     }

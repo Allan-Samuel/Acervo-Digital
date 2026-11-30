@@ -79,7 +79,7 @@ button {
 .destaque h1 {
     margin: 8px 0 7px;
     color: var(--vinho);
-    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-family: 'Trajan Pro', 'Trajan Pro 3', Trajan, 'Cormorant Garamond', Georgia, serif;
     font-size: clamp(40px, 6vw, 70px);
     font-weight: 600;
     letter-spacing: .12em;
